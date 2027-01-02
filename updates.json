@@ -1,1 +1,193 @@
-{}
+{
+    "youtube": {
+        "app_version": "21.40.166",
+        "patches_versions": [
+            "v2.9.0"
+        ],
+        "cli_version": "v2.10.0",
+        "ms_epoch_since_patched": 1798929800266,
+        "date_patched": "2027-01-02 22:43:20.265702+09:00",
+        "app_dump": {
+            "app_name": "youtube",
+            "app_version": "21.40.166",
+            "experiment": false,
+            "cli_dl": "https://github.com/MorpheApp/morphe-cli/releases/latest",
+            "patches_dl_list": [
+                "https://github.com/MorpheApp/morphe-patches/releases/latest"
+            ],
+            "patches_dl": "https://github.com/MorpheApp/morphe-patches/releases/latest",
+            "exclude_request": [
+                "custom-branding",
+                "custom-font",
+                "custom-name",
+                "change-header",
+                "enable-debugging"
+            ],
+            "include_request": [],
+            "resource": {
+                "cli": {
+                    "file_name": "741062b41d7b086f72a106739e811f556b26f449e2cd795953cb6108f42fd77c.jar",
+                    "version": "v2.10.0"
+                },
+                "patches": {
+                    "file_name": "ad8620372ee69544b600e6a0d288b4b1176805c30f5a065f9aa89a66fe9e92e1.mpp",
+                    "version": "v2.9.0"
+                }
+            },
+            "patch_bundles": [
+                {
+                    "name": "patches",
+                    "file_name": "ad8620372ee69544b600e6a0d288b4b1176805c30f5a065f9aa89a66fe9e92e1.mpp",
+                    "version": "v2.9.0"
+                }
+            ],
+            "no_of_patches": 156,
+            "keystore_name": "revanced.keystore",
+            "archs_to_build": [],
+            "options_file": "options.json",
+            "download_file_name": "youtube.apk",
+            "download_dl": "https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=16607616&key=b47959d151dfa91bddca09e544d79c88c6f0563c&forcebaseapk=true",
+            "download_source": "https://www.apkmirror.com/apk/google-inc/youtube/",
+            "package_name": "com.google.android.youtube",
+            "old_key": true,
+            "patches": [],
+            "space_formatted": true,
+            "cli_argsf": "",
+            "effective_cli_argsf": "morphe-cli",
+            "cli_lpargs": "",
+            "cli_pargs": "",
+            "cli_lp_args": {
+                "CMD": "list-patches",
+                "DESCRIPTIONS": "",
+                "FILTER_PACKAGE_NAME": "",
+                "INDEX": "-i",
+                "OPTIONS": "-o",
+                "PACKAGES": "-p",
+                "PATCHES": "--patches",
+                "PATCHES_POST": "",
+                "TEMPORARY_FILES_PATH": "",
+                "UNIVERSAL": "-u",
+                "VERSIONS": "-v"
+            },
+            "cli_p_args": {
+                "APK": "__POSITIONAL__",
+                "CMD": "patch",
+                "CONTINUE_ON_ERROR": "--continue-on-error",
+                "DISABLED": "-d",
+                "ENABLED": "-e",
+                "EXCLUSIVE": "--exclusive",
+                "FORCE": "--force",
+                "KEYSTORE": "--keystore",
+                "KEYSTORE_ENTRY_ALIAS": "--keystore-entry-alias=alias",
+                "KEYSTORE_ENTRY_PASSWORD": "--keystore-entry-password=ReVanced",
+                "KEYSTORE_PASSWORD": "--keystore-password=ReVanced",
+                "OPTIONS": "-O",
+                "OUTPUT": "-o",
+                "PATCHES": "-p",
+                "PATCHES_POST": "",
+                "PURGE": "",
+                "RIP_LIB": "",
+                "STRIPLIBS": "--striplibs",
+                "TEMPORARY_FILES_PATH": "-t"
+            },
+            "_cached_output_file_name": "youtube-revanced-v21.40.166-p2.9.0-270102.apk"
+        },
+        "output_file_name": "youtube-revanced-v21.40.166-p2.9.0-270102.apk"
+    },
+    "youtube_music": {
+        "app_version": "9.40.51",
+        "patches_versions": [
+            "v2.9.0"
+        ],
+        "cli_version": "v2.10.0",
+        "ms_epoch_since_patched": 1798929751634,
+        "date_patched": "2027-01-02 22:42:31.633627+09:00",
+        "app_dump": {
+            "app_name": "youtube_music",
+            "app_version": "9.40.51",
+            "experiment": false,
+            "cli_dl": "https://github.com/MorpheApp/morphe-cli/releases/latest",
+            "patches_dl_list": [
+                "https://github.com/MorpheApp/morphe-patches/releases/latest"
+            ],
+            "patches_dl": "https://github.com/MorpheApp/morphe-patches/releases/latest",
+            "exclude_request": [
+                "custom-branding",
+                "custom-font",
+                "change-header",
+                "enable-debugging"
+            ],
+            "include_request": [
+                "predictive-back-gesture"
+            ],
+            "resource": {
+                "cli": {
+                    "file_name": "741062b41d7b086f72a106739e811f556b26f449e2cd795953cb6108f42fd77c.jar",
+                    "version": "v2.10.0"
+                },
+                "patches": {
+                    "file_name": "ad8620372ee69544b600e6a0d288b4b1176805c30f5a065f9aa89a66fe9e92e1.mpp",
+                    "version": "v2.9.0"
+                }
+            },
+            "patch_bundles": [
+                {
+                    "name": "patches",
+                    "file_name": "ad8620372ee69544b600e6a0d288b4b1176805c30f5a065f9aa89a66fe9e92e1.mpp",
+                    "version": "v2.9.0"
+                }
+            ],
+            "no_of_patches": 83,
+            "keystore_name": "revanced.keystore",
+            "archs_to_build": [],
+            "options_file": "options.json",
+            "download_file_name": "youtube_music.apk",
+            "download_dl": "https://www.apkmirror.com/wp-content/themes/APKMirror/download.php?id=16381175&key=42f7769ae8662669f08c04ea3c0c647c1df4bacf&forcebaseapk=true",
+            "download_source": "https://www.apkmirror.com/apk/google-inc/youtube-music/",
+            "package_name": "com.google.android.apps.youtube.music",
+            "old_key": true,
+            "patches": [],
+            "space_formatted": true,
+            "cli_argsf": "",
+            "effective_cli_argsf": "morphe-cli",
+            "cli_lpargs": "",
+            "cli_pargs": "",
+            "cli_lp_args": {
+                "CMD": "list-patches",
+                "DESCRIPTIONS": "",
+                "FILTER_PACKAGE_NAME": "",
+                "INDEX": "-i",
+                "OPTIONS": "-o",
+                "PACKAGES": "-p",
+                "PATCHES": "--patches",
+                "PATCHES_POST": "",
+                "TEMPORARY_FILES_PATH": "",
+                "UNIVERSAL": "-u",
+                "VERSIONS": "-v"
+            },
+            "cli_p_args": {
+                "APK": "__POSITIONAL__",
+                "CMD": "patch",
+                "CONTINUE_ON_ERROR": "--continue-on-error",
+                "DISABLED": "-d",
+                "ENABLED": "-e",
+                "EXCLUSIVE": "--exclusive",
+                "FORCE": "--force",
+                "KEYSTORE": "--keystore",
+                "KEYSTORE_ENTRY_ALIAS": "--keystore-entry-alias=alias",
+                "KEYSTORE_ENTRY_PASSWORD": "--keystore-entry-password=ReVanced",
+                "KEYSTORE_PASSWORD": "--keystore-password=ReVanced",
+                "OPTIONS": "-O",
+                "OUTPUT": "-o",
+                "PATCHES": "-p",
+                "PATCHES_POST": "",
+                "PURGE": "",
+                "RIP_LIB": "",
+                "STRIPLIBS": "--striplibs",
+                "TEMPORARY_FILES_PATH": "-t"
+            },
+            "_cached_output_file_name": "youtube_music-revanced-v9.40.51-p2.9.0-270102.apk"
+        },
+        "output_file_name": "youtube_music-revanced-v9.40.51-p2.9.0-270102.apk"
+    }
+}
